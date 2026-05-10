@@ -1,0 +1,17 @@
+{
+  "name": "cv-crafter",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Monorepo for CV Crafter frontend, backend, and shared types",
+  "workspaces": [
+    "frontend",
+    "backend",
+    "shared"
+  ],
+"scripts": {
+  "dev": "ts-node-dev --respawn --transpile-only --esm src/index.ts",
+  "start": "node dist/index.js",
+  "build": "tsc"
+}
+  
+}

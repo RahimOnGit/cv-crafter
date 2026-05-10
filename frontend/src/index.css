@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Glassmorphism card */
+.glass-card {
+  @apply bg-white/30 backdrop-blur-lg rounded-xl border border-white/20;
+}
